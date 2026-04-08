@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI';
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            overflow: hidden;
+        }
+
+        /* Floating animation */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 35px;
+            width: 320px;
+            border-radius: 15px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.6);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        h2 {
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.15);
+            color: white;
+            transition: 0.3s;
+        }
+
+        input::placeholder {
+            color: #ddd;
+        }
+
+        input:focus {
+            outline: none;
+            background: rgba(255,255,255,0.25);
+            transform: scale(1.05);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 0px 15px #00c6ff;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Login Form</h2>
+
+    <form action="/dashboard" method="post">
+        <input type="text" name="name" placeholder="Enter Name">
+        <input type="text" name="phone" placeholder="Enter Phone">
+        <input type="email" name="email" placeholder="Enter Email">
+        <input type="password" name="password" placeholder="Enter Password">
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+</body>
+</html>
